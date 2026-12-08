@@ -132,3 +132,5 @@ table(magic_clean$Class)
 
 # Class proportions after cleaning
 round(prop.table(table(magic_clean$Class)) * 100, 2)
+
+
