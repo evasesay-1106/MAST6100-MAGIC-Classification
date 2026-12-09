@@ -1,0 +1,5 @@
+"Model","True_Negatives","False_Positives","False_Negatives","True_Positives"
+"GLM",790,524,236,2230
+"LDA",740,574,214,2252
+"RF",1007,307,138,2328
+"DNN",1007,307,152,2314
